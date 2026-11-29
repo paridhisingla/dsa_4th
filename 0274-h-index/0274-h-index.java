@@ -13,5 +13,6 @@ class Solution {
             if(sum>=i) return i;
         }
         return 0;
+
     }
 }
