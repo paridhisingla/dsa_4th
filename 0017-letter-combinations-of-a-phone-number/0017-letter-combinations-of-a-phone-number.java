@@ -11,7 +11,7 @@ class Solution {
             result.add(current.toString());
             return;
         }
-        String letter=map[digits.charAt(index)-'0'];
+        String letter= map[digits.charAt(index)-'0'];
         for(int i=0; i<letter.length(); i++){
             current.append(letter.charAt(i));
             backtrack(digits, index+1, current, result, map);
