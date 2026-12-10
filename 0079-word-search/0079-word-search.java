@@ -5,9 +5,8 @@ class Solution {
         for(int r=0; r<m; r++){
             for(int c=0; c<n; c++){
                 if(board[r][c]==word.charAt(0)){
-                    boolean found=dfs(board, word, r, c, 0);
+                    boolean found= dfs(board, word, r, c, 0);
                     if(found) return true;
-
                 }
             }
         }
@@ -23,10 +22,10 @@ class Solution {
         board[r][c]='.';
         if(dfs(board, word, r+1, c, wordindex+1)||
         dfs(board, word, r-1, c, wordindex+1)||
-        dfs(board, word, r, c+1, wordindex+1)||
-        dfs(board, word, r, c-1, wordindex+1))
-        return true;
+        dfs(board, word, r, c-1, wordindex+1)||
+        dfs(board, word, r, c+1, wordindex+1)) return true;
         board[r][c]=ch;
         return false;
-    }
+
+    } 
 }
