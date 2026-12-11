@@ -12,7 +12,7 @@ class Solution {
         for(int i=index; i<candidates.length; i++){
             if(candidates[i]>target) continue;
             current.add(candidates[i]);
-            backtrack(candidates, target-candidates[i], i, current, result);
+            backtrack(candidates, target-candidates[i],i, current, result);
             current.remove(current.size()-1);
         }
     }
