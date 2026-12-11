@@ -160,6 +160,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/paridhisingla/dsa_4th/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/paridhisingla/dsa_4th/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/paridhisingla/dsa_4th/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3983-subsequence-after-one-replacement](https://github.com/paridhisingla/dsa_4th/tree/master/3983-subsequence-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
@@ -519,6 +520,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/paridhisingla/dsa_4th/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/paridhisingla/dsa_4th/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/paridhisingla/dsa_4th/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3983-subsequence-after-one-replacement](https://github.com/paridhisingla/dsa_4th/tree/master/3983-subsequence-after-one-replacement) |
 ## Graph Theory
 |  |
 | ------- |
