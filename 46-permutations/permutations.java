@@ -9,15 +9,14 @@ class Solution {
         if(nums.length==current.size()){
             result.add(new ArrayList<>(current));
             return;
-
         }
         for(int i=0; i<nums.length; i++){
-                if(visited[i]) continue;
-                visited[i]=true;
-                current.add(nums[i]);
-                backtrack(nums, current, result, visited);
-                current.remove(current.size()-1);
-                visited[i]=false;
+            if(visited[i]) continue;
+            visited[i]=true;
+            current.add(nums[i]);
+            backtrack(nums, current, result, visited);
+            current.remove(current.size()-1);
+            visited[i]=false;
         }
     }
 }
