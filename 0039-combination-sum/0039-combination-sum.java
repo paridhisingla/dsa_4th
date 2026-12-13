@@ -8,6 +8,7 @@ class Solution {
         if(target==0){
             result.add(new ArrayList<>(current));
             return;
+
         }
         for(int i=index; i<candidates.length; i++){
             if(candidates[i]>target) continue;
