@@ -3,7 +3,7 @@ class Solution {
         boolean[] cols= new boolean[n];
         boolean[] diag1= new boolean[2*n-1];
         boolean[] diag2= new boolean[2*n-1];
-        return backtrack(0, n, cols, diag1, diag2);
+      return backtrack(0, n, cols, diag1, diag2);
     }
     public int backtrack(int row, int n, boolean[] cols, boolean[] diag1, boolean[] diag2){
         if(row==n) return 1;
