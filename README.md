@@ -305,6 +305,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/paridhisingla/dsa_4th/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/paridhisingla/dsa_4th/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/paridhisingla/dsa_4th/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/paridhisingla/dsa_4th/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/paridhisingla/dsa_4th/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/paridhisingla/dsa_4th/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/paridhisingla/dsa_4th/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -473,6 +474,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/paridhisingla/dsa_4th/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/paridhisingla/dsa_4th/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/paridhisingla/dsa_4th/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/paridhisingla/dsa_4th/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/paridhisingla/dsa_4th/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/paridhisingla/dsa_4th/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/paridhisingla/dsa_4th/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -597,6 +599,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/paridhisingla/dsa_4th/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/paridhisingla/dsa_4th/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/paridhisingla/dsa_4th/tree/master/1872-stone-game-viii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/paridhisingla/dsa_4th/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/paridhisingla/dsa_4th/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/paridhisingla/dsa_4th/tree/master/3904-smallest-stable-index-ii) |
 ## Zero-Sum Game
@@ -851,4 +854,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/paridhisingla/dsa_4th/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/paridhisingla/dsa_4th/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
