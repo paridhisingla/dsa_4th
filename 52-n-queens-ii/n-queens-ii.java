@@ -1,6 +1,6 @@
 class Solution {
     public int totalNQueens(int n) {
-        boolean[] cols= new boolean[n];
+        boolean[] cols=new boolean[n];
         boolean[] diag1= new boolean[2*n-1];
         boolean[] diag2= new boolean[2*n-1];
         return backtrack(0, n, cols, diag1, diag2);
