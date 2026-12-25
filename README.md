@@ -85,6 +85,7 @@
 | [0319-bulb-switcher](https://github.com/paridhisingla/dsa_4th/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/paridhisingla/dsa_4th/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/paridhisingla/dsa_4th/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/paridhisingla/dsa_4th/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/paridhisingla/dsa_4th/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/paridhisingla/dsa_4th/tree/master/1140-stone-game-ii) |
@@ -347,6 +348,7 @@
 | [0200-number-of-islands](https://github.com/paridhisingla/dsa_4th/tree/master/0200-number-of-islands) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/paridhisingla/dsa_4th/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/paridhisingla/dsa_4th/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/paridhisingla/dsa_4th/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/paridhisingla/dsa_4th/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/paridhisingla/dsa_4th/tree/master/1254-number-of-closed-islands) |
@@ -366,6 +368,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/paridhisingla/dsa_4th/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/paridhisingla/dsa_4th/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/paridhisingla/dsa_4th/tree/master/0404-sum-of-left-leaves) |
+| [0672-bulb-switcher-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/paridhisingla/dsa_4th/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/paridhisingla/dsa_4th/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/paridhisingla/dsa_4th/tree/master/1096-brace-expansion-ii) |
@@ -689,6 +692,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/paridhisingla/dsa_4th/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/paridhisingla/dsa_4th/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/paridhisingla/dsa_4th/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/paridhisingla/dsa_4th/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
