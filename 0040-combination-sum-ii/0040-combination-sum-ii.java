@@ -5,18 +5,18 @@ class Solution {
         backtrack(candidates, target, 0, new ArrayList<>(), result);
         return result;
     }
-    public void backtrack(int[] candidates, int target, int index, List<Integer> current , List<List<Integer>> result){
+    public void backtrack(int[] candidates, int target, int index, List<Integer> current, List<List<Integer>> result){
         if(target==0){
             result.add(new ArrayList<>(current));
             return;
         }
         for(int i=index; i<candidates.length; i++){
             if(candidates[i]>target) continue;
-            if(i>index && candidates[i]==candidates[i-1] ) continue;
+            if(i>index && candidates[i]==candidates[i-1]) continue;
             current.add(candidates[i]);
             backtrack(candidates, target-candidates[i], i+1, current, result);
             current.remove(current.size()-1);
-            
+
         }
     }
 }
