@@ -240,6 +240,7 @@
 | [0055-jump-game](https://github.com/paridhisingla/dsa_4th/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/paridhisingla/dsa_4th/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/paridhisingla/dsa_4th/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/paridhisingla/dsa_4th/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/paridhisingla/dsa_4th/tree/master/0088-merge-sorted-array) |
@@ -597,6 +598,7 @@
 | [0051-n-queens](https://github.com/paridhisingla/dsa_4th/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/paridhisingla/dsa_4th/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/paridhisingla/dsa_4th/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/paridhisingla/dsa_4th/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/paridhisingla/dsa_4th/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/paridhisingla/dsa_4th/tree/master/1096-brace-expansion-ii) |
@@ -697,6 +699,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/paridhisingla/dsa_4th/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/paridhisingla/dsa_4th/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/paridhisingla/dsa_4th/tree/master/1386-cinema-seat-allocation) |
