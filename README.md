@@ -115,6 +115,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/paridhisingla/dsa_4th/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/paridhisingla/dsa_4th/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/paridhisingla/dsa_4th/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/paridhisingla/dsa_4th/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -169,6 +170,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/paridhisingla/dsa_4th/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/paridhisingla/dsa_4th/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/paridhisingla/dsa_4th/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/paridhisingla/dsa_4th/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/paridhisingla/dsa_4th/tree/master/3983-subsequence-after-one-replacement) |
 ## Combinatorics
 |  |
@@ -514,6 +516,7 @@
 | [3360-stone-removal-game](https://github.com/paridhisingla/dsa_4th/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/paridhisingla/dsa_4th/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/paridhisingla/dsa_4th/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/paridhisingla/dsa_4th/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
