@@ -9,8 +9,9 @@ class Solution {
                 intervals[++e][0]=interval[0];
                 intervals[e][1]=interval[1];
             }
+
         }
-        if(e==intervals.length) return intervals;
+        if(e==intervals.length)return intervals;
         return Arrays.copyOfRange(intervals, 0, e+1);
     }
 }
