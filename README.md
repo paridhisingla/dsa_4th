@@ -37,6 +37,7 @@
 | [0001-two-sum](https://github.com/paridhisingla/dsa_4th/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/paridhisingla/dsa_4th/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/paridhisingla/dsa_4th/tree/master/0037-sudoku-solver) |
+| [0073-set-matrix-zeroes](https://github.com/paridhisingla/dsa_4th/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/paridhisingla/dsa_4th/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/paridhisingla/dsa_4th/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/paridhisingla/dsa_4th/tree/master/0160-intersection-of-two-linked-lists) |
@@ -245,6 +246,7 @@
 | [0056-merge-intervals](https://github.com/paridhisingla/dsa_4th/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/paridhisingla/dsa_4th/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/paridhisingla/dsa_4th/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/paridhisingla/dsa_4th/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/paridhisingla/dsa_4th/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -395,6 +397,7 @@
 | [0054-spiral-matrix](https://github.com/paridhisingla/dsa_4th/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/paridhisingla/dsa_4th/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/paridhisingla/dsa_4th/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/paridhisingla/dsa_4th/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/paridhisingla/dsa_4th/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/paridhisingla/dsa_4th/tree/master/0200-number-of-islands) |
