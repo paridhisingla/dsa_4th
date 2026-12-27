@@ -240,6 +240,7 @@
 | [0053-maximum-subarray](https://github.com/paridhisingla/dsa_4th/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/paridhisingla/dsa_4th/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/paridhisingla/dsa_4th/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/paridhisingla/dsa_4th/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/paridhisingla/dsa_4th/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/paridhisingla/dsa_4th/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/paridhisingla/dsa_4th/tree/master/0078-subsets) |
@@ -421,6 +422,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/paridhisingla/dsa_4th/tree/master/0015-3sum) |
+| [0056-merge-intervals](https://github.com/paridhisingla/dsa_4th/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/paridhisingla/dsa_4th/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/paridhisingla/dsa_4th/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/paridhisingla/dsa_4th/tree/master/0268-missing-number) |
@@ -898,4 +900,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/paridhisingla/dsa_4th/tree/master/0319-bulb-switcher) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/paridhisingla/dsa_4th/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
