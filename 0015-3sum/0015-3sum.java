@@ -9,7 +9,7 @@ class Solution {
             while(j<k){
                 int sum=nums[i]+nums[j]+nums[k];
                 if(sum>0) k--;
-                else if(sum<0) i++;
+                else if(sum<0) j++;
                 else{
                   ans.add(Arrays.asList(nums[i], nums[j], nums[k]));
                   j++;
