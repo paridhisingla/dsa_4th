@@ -10,9 +10,8 @@ class Solution {
             return;
         }
         if(open<n)
-        backtrack(n, open+1, closed, current+"(", result);
+        backtrack(n, open+1, closed, current+'(', result);
         if(closed<open)
-         backtrack(n, open, closed+1, current+")", result);
-       
+        backtrack(n, open, closed+1, current+')', result);
     }
 }
