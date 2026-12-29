@@ -1,7 +1,7 @@
 class Solution {
     public List<List<Integer>> subsetsWithDup(int[] nums) {
-       List<List<Integer>> result= new ArrayList<>();
-       Arrays.sort(nums);
+      List<List<Integer>> result= new ArrayList<>();
+      Arrays.sort(nums);
         backtrack(nums, 0, new ArrayList<>(), result);
         return result;
     }
@@ -12,6 +12,6 @@ class Solution {
             current.add(nums[i]);
             backtrack(nums, i+1, current, result);
             current.remove(current.size()-1);
-        } 
+        }  
     }
 }
